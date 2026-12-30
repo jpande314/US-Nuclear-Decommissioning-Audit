@@ -1,0 +1,47 @@
+plant,operator_group,as_of_year,cum_spend_in_panel_m,rem_tot_m,eac_panel_nominal_m,dtf_balance_m
+Oyster Creek,Private_Holtec,2021,496.0,444.0,940.0,593.0
+Oyster Creek,Private_Holtec,2022,591.0,362.0,953.0,395.0
+Oyster Creek,Private_Holtec,2023,649.0,331.0,980.0,406.8
+Oyster Creek,Private_Holtec,2024,702.0,302.0,1004.0,362.4
+Oyster Creek,Private_Holtec,2025,778.0,237.0,1015.0,335.7
+Pilgrim,Private_Holtec,2021,497.0,661.0,1158.0,825.0
+Pilgrim,Private_Holtec,2022,596.0,586.0,1182.0,518.0
+Pilgrim,Private_Holtec,2023,682.0,592.0,1274.0,542.8
+Pilgrim,Private_Holtec,2024,737.0,557.0,1294.0,484.7
+Pilgrim,Private_Holtec,2025,800.0,488.0,1288.0,465.9
+Indian Point 1,Private_Holtec,2021,20.0,604.0,624.0,655.0
+Indian Point 1,Private_Holtec,2022,20.0,629.0,649.0,558.0
+Indian Point 1,Private_Holtec,2023,57.0,668.0,725.0,611.8
+Indian Point 1,Private_Holtec,2024,89.0,650.0,739.0,660.8
+Indian Point 1,Private_Holtec,2025,146.0,628.0,774.0,643.0
+Indian Point 2,Private_Holtec,2021,53.0,721.0,774.0,786.0
+Indian Point 2,Private_Holtec,2022,203.0,635.0,838.0,619.0
+Indian Point 2,Private_Holtec,2023,370.0,627.0,997.0,564.7
+Indian Point 2,Private_Holtec,2024,419.0,620.0,1039.0,520.9
+Indian Point 2,Private_Holtec,2025,512.0,556.0,1068.0,498.0
+Indian Point 3,Private_Holtec,2021,101.0,957.0,1058.0,931.0
+Indian Point 3,Private_Holtec,2022,249.0,770.0,1019.0,742.0
+Indian Point 3,Private_Holtec,2023,522.0,688.0,1210.0,648.8
+Indian Point 3,Private_Holtec,2024,578.0,606.0,1184.0,479.6
+Indian Point 3,Private_Holtec,2025,646.0,520.0,1166.0,421.0
+Kewaunee,Private_EnergySolutions,2023,169.3,742.7,912.0,801.4
+Kewaunee,Private_EnergySolutions,2024,367.3,712.8,1080.1,752.4
+Kewaunee,Private_EnergySolutions,2025,534.2,677.4,1211.6,653.2
+Fort Calhoun,Utility_DECON,2021,612.52,809.75,1422.27,519.7
+Fort Calhoun,Utility_DECON,2022,760.24,685.41,1445.65,534.9
+Fort Calhoun,Utility_DECON,2023,872.97,575.36,1448.33,480.0
+Fort Calhoun,Utility_DECON,2024,971.72,446.25,1417.97,403.66
+Fort Calhoun,Utility_DECON,2025,1057.05,382.19,1439.24,339.71
+Crystal River 3,Private_NorthStar,2020,79.82,773.96,853.78,639.75
+Crystal River 3,Private_NorthStar,2021,184.71,635.43,820.14,563.29
+Crystal River 3,Private_NorthStar,2022,279.61,528.27,807.88,462.14
+Crystal River 3,Private_NorthStar,2023,357.09,423.72,780.81,426.76
+Crystal River 3,Private_NorthStar,2024,441.02,314.81,755.83,335.53
+Crystal River 3,Private_NorthStar,2025,501.49,286.53,788.02,325.5
+Vermont Yankee,Private_NorthStar,2019,95.41,696.23,791.64,443.97
+Vermont Yankee,Private_NorthStar,2020,176.39,640.51,816.9,388.02
+Vermont Yankee,Private_NorthStar,2021,264.48,554.7,819.18,305.37
+Vermont Yankee,Private_NorthStar,2022,349.3,464.18,813.48,219.84
+Vermont Yankee,Private_NorthStar,2023,418.64,398.72,817.36,159.97
+Vermont Yankee,Private_NorthStar,2024,473.56,341.5,815.06,113.81
+Vermont Yankee,Private_NorthStar,2025,517.39,306.18,823.57,93.38

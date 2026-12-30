@@ -1,0 +1,20 @@
+{
+  "dce_rows": 77,
+  "dce_unique_plants": 20,
+  "annual_spend_rows": 75,
+  "annual_spend_unique_plants": 16,
+  "variance_pairs": 51,
+  "variance_unique_plants": 13,
+  "latest_2025ye_plants": 20,
+  "reconciled_2024ye_commercial_units": 19,
+  "secy_table2_commercial_total": 19,
+  "basis_counts": {
+    "RAD-ONLY": 15,
+    "ALL-IN (Rad+SF+SR)": 3,
+    "RAD+SR (Excl. SF)": 1
+  },
+  "max_abs_bal_diff_pct": 0.0,
+  "bad_dce_sum_count": 0,
+  "bad_spend_sum_count": 0,
+  "bad_variance_sum_count": 0
+}

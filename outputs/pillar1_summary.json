@@ -1,0 +1,693 @@
+{
+  "pillar_1a_operating": {
+    "by_secy_year": [
+      {
+        "report_year": 2017,
+        "n_units": 100,
+        "n_ssce": 4,
+        "total_dtf_b": 53.42,
+        "total_req_b": 53.96,
+        "median_formula_m": 484.2,
+        "median_ssce_m": 1006.1,
+        "units_below_100pct_current": 62,
+        "units_below_100pct_projected": 6
+      },
+      {
+        "report_year": 2019,
+        "n_units": 98,
+        "n_ssce": 5,
+        "total_dtf_b": 56.43,
+        "total_req_b": 55.23,
+        "median_formula_m": 508.2,
+        "median_ssce_m": 943.5,
+        "units_below_100pct_current": 53,
+        "units_below_100pct_projected": 6
+      },
+      {
+        "report_year": 2021,
+        "n_units": 95,
+        "n_ssce": 6,
+        "total_dtf_b": 71.14,
+        "total_req_b": 56.16,
+        "median_formula_m": 514.6,
+        "median_ssce_m": 1090.1,
+        "units_below_100pct_current": 25,
+        "units_below_100pct_projected": 2
+      },
+      {
+        "report_year": 2023,
+        "n_units": 93,
+        "n_ssce": 4,
+        "total_dtf_b": 67.02,
+        "total_req_b": 58.57,
+        "median_formula_m": 580.7,
+        "median_ssce_m": 1110.4,
+        "units_below_100pct_current": 35,
+        "units_below_100pct_projected": 4
+      },
+      {
+        "report_year": 2025,
+        "n_units": 94,
+        "n_ssce": 3,
+        "total_dtf_b": 84.59,
+        "total_req_b": 57.45,
+        "median_formula_m": 558.8,
+        "median_ssce_m": 1287.4,
+        "units_below_100pct_current": 24,
+        "units_below_100pct_projected": 2
+      }
+    ],
+    "beaver_valley_1_ssce_m": 920.97,
+    "beaver_valley_2_formula_m": 550.17,
+    "beaver_valley_gap_pct": 67.4,
+    "beaver_valley_1_funding_ratio_pct": 39.1,
+    "n_ssce_observations_2017_2025": 22,
+    "median_ssce_to_formula_ratio": 2.012,
+    "iqr_ssce_to_formula_ratio": [
+      1.544,
+      2.298
+    ],
+    "min_ssce_to_formula_ratio": 1.278,
+    "max_ssce_to_formula_ratio": 3.287,
+    "op25_n_formula_units": 91,
+    "op25_formula_units_total_b": 53.86,
+    "implied_op25_fleet_ssce_gap_b": 54.51,
+    "drawdown_2021_to_2023_median_pct": -2.3,
+    "drawdown_2021_to_2023_p10_pct": -7.3,
+    "drawdown_2021_to_2023_n_units": 92,
+    "drawdown_2021_to_2023_n_negative": 71
+  },
+  "pillar_1b_headline_illusion": {
+    "secy_2024ye_commercial_census_reconciled": "19 of 19 (100.0%)",
+    "secy_2024ye_basis_counts": {
+      "RAD-ONLY": 15,
+      "ALL-IN (Rad+SF+SR)": 3,
+      "RAD+SR (Excl. SF)": 1
+    },
+    "secy_2024ye_omitted_nonrad_obligations_m": 3131.9,
+    "n_sites_2025ye_total": 20,
+    "n_secy19_2025ye": 19,
+    "n_surplus_rad_only_all20": 18,
+    "n_surplus_allin_all20": 8,
+    "n_below_100_allin_all20": 12,
+    "n_flipped_all20": 10,
+    "flipped_sites_all20": [
+      "Kewaunee",
+      "Three Mile Island 2",
+      "Indian Point 2",
+      "Indian Point 3",
+      "Palisades",
+      "Pilgrim",
+      "Vermont Yankee",
+      "Fort Calhoun",
+      "Zion 1-2 ISFSI",
+      "Duane Arnold"
+    ],
+    "n_flipped_secy19": 9,
+    "n_flipped_active_nonrestart": 8,
+    "flipped_active_nonrestart": [
+      "Kewaunee",
+      "Three Mile Island 2",
+      "Indian Point 2",
+      "Indian Point 3",
+      "Pilgrim",
+      "Vermont Yankee",
+      "Fort Calhoun",
+      "Zion 1-2 ISFSI"
+    ],
+    "total_non_rad_remaining_2025ye_b": 5.763,
+    "holtec_6_unreimbursed_2025ye_m": 98.4,
+    "by_operator_group_2025ye": [
+      {
+        "operator_group": "Private_EnergySolutions",
+        "n_sites": 2,
+        "dtf_plus_sf_trust_m": 1442.4,
+        "rem_rad_m": 1218.3,
+        "rem_sf_m": 331.1,
+        "rem_sr_m": 59.0,
+        "rem_total_m": 1608.4,
+        "agg_rad_ratio_pct": 118.4,
+        "agg_allin_ratio_pct": 89.7,
+        "n_flipped": 2
+      },
+      {
+        "operator_group": "Private_Holtec",
+        "n_sites": 6,
+        "dtf_plus_sf_trust_m": 2975.6,
+        "rem_rad_m": 1985.0,
+        "rem_sf_m": 850.0,
+        "rem_sr_m": 244.5,
+        "rem_total_m": 3080.0,
+        "agg_rad_ratio_pct": 149.9,
+        "agg_allin_ratio_pct": 96.6,
+        "n_flipped": 4
+      },
+      {
+        "operator_group": "Private_NorthStar",
+        "n_sites": 2,
+        "dtf_plus_sf_trust_m": 418.9,
+        "rem_rad_m": 84.8,
+        "rem_sf_m": 482.0,
+        "rem_sr_m": 25.8,
+        "rem_total_m": 592.7,
+        "agg_rad_ratio_pct": 488.6,
+        "agg_allin_ratio_pct": 70.7,
+        "n_flipped": 1
+      },
+      {
+        "operator_group": "Utility_DECON",
+        "n_sites": 4,
+        "dtf_plus_sf_trust_m": 3637.4,
+        "rem_rad_m": 500.0,
+        "rem_sf_m": 1398.8,
+        "rem_sr_m": 1378.1,
+        "rem_total_m": 3276.9,
+        "agg_rad_ratio_pct": 727.4,
+        "agg_allin_ratio_pct": 111.0,
+        "n_flipped": 1
+      },
+      {
+        "operator_group": "Utility_ISFSI_PostDECON",
+        "n_sites": 1,
+        "dtf_plus_sf_trust_m": 66.9,
+        "rem_rad_m": 12.6,
+        "rem_sf_m": 167.2,
+        "rem_sr_m": 0.0,
+        "rem_total_m": 179.8,
+        "agg_rad_ratio_pct": 113.4,
+        "agg_allin_ratio_pct": 37.2,
+        "n_flipped": 1
+      },
+      {
+        "operator_group": "Utility_SAFSTOR",
+        "n_sites": 5,
+        "dtf_plus_sf_trust_m": 3329.0,
+        "rem_rad_m": 2989.8,
+        "rem_sf_m": 646.2,
+        "rem_sr_m": 179.7,
+        "rem_total_m": 3815.8,
+        "agg_rad_ratio_pct": 109.6,
+        "agg_allin_ratio_pct": 87.2,
+        "n_flipped": 1
+      }
+    ]
+  },
+  "pillar_1c_variance_and_correlation": {
+    "n_active_variance_pairs_total": 49,
+    "by_operator_group": [
+      {
+        "operator_group": "Private_EnergySolutions",
+        "n_pairs": 6,
+        "n_plants": 2,
+        "mean_err_pct": 15.46,
+        "median_err_pct": 22.93,
+        "std_err_pct": 18.17,
+        "mad_abs_err_pct": 20.2,
+        "boot_95ci_pct": [
+          1.01,
+          27.38
+        ],
+        "sum_est_m": 626.7,
+        "sum_act_m": 738.2,
+        "dollar_weighted_err_pct": 17.79
+      },
+      {
+        "operator_group": "Private_Holtec",
+        "n_pairs": 25,
+        "n_plants": 6,
+        "mean_err_pct": 8.39,
+        "median_err_pct": 0.83,
+        "std_err_pct": 34.75,
+        "mad_abs_err_pct": 28.19,
+        "boot_95ci_pct": [
+          -4.48,
+          22.28
+        ],
+        "sum_est_m": 2381.5,
+        "sum_act_m": 2451.1,
+        "dollar_weighted_err_pct": 2.92
+      },
+      {
+        "operator_group": "Private_NorthStar",
+        "n_pairs": 6,
+        "n_plants": 2,
+        "mean_err_pct": -5.71,
+        "median_err_pct": -8.19,
+        "std_err_pct": 17.16,
+        "mad_abs_err_pct": 13.71,
+        "boot_95ci_pct": [
+          -17.15,
+          7.8
+        ],
+        "sum_est_m": 450.38,
+        "sum_act_m": 413.45,
+        "dollar_weighted_err_pct": -8.2
+      },
+      {
+        "operator_group": "Utility_DECON",
+        "n_pairs": 5,
+        "n_plants": 1,
+        "mean_err_pct": -2.66,
+        "median_err_pct": -7.17,
+        "std_err_pct": 22.88,
+        "mad_abs_err_pct": 18.54,
+        "boot_95ci_pct": [
+          -19.77,
+          16.02
+        ],
+        "sum_est_m": 602.7,
+        "sum_act_m": 583.43,
+        "dollar_weighted_err_pct": -3.2
+      },
+      {
+        "operator_group": "Utility_SAFSTOR",
+        "n_pairs": 7,
+        "n_plants": 2,
+        "mean_err_pct": -34.12,
+        "median_err_pct": -25.0,
+        "std_err_pct": 23.5,
+        "mad_abs_err_pct": 34.12,
+        "boot_95ci_pct": [
+          -52.27,
+          -22.58
+        ],
+        "sum_est_m": 120.71,
+        "sum_act_m": 50.28,
+        "dollar_weighted_err_pct": -58.35
+      }
+    ],
+    "decon_vs_safstor_mannwhitney_u": 264.0,
+    "decon_vs_safstor_p_value": 0.00028,
+    "across_4_decon_operators_kruskal_h": 2.21,
+    "across_4_decon_operators_p_value": 0.53,
+    "holtec_intra_fleet_corr_sites": [
+      "Indian Point 1",
+      "Indian Point 2",
+      "Indian Point 3",
+      "Oyster Creek",
+      "Pilgrim"
+    ],
+    "holtec_mean_pairwise_corr": 0.778,
+    "holtec_median_pairwise_corr": 0.785,
+    "holtec_min_max_pairwise_corr": [
+      0.455,
+      0.961
+    ],
+    "industry_decon_by_calendar_year": [
+      {
+        "spend_year": 2021,
+        "n_sites": 6,
+        "n_operators": 2,
+        "mean_site_err_pct": -7.88,
+        "median_site_err_pct": -7.48,
+        "pct_sites_over_budget": 33.33,
+        "sum_est_m": 795.39,
+        "sum_act_m": 775.91,
+        "agg_dollar_err_pct": -2.45
+      },
+      {
+        "spend_year": 2022,
+        "n_sites": 5,
+        "n_operators": 2,
+        "mean_site_err_pct": -17.13,
+        "median_site_err_pct": -24.0,
+        "pct_sites_over_budget": 20.0,
+        "sum_est_m": 781.37,
+        "sum_act_m": 639.72,
+        "agg_dollar_err_pct": -18.13
+      },
+      {
+        "spend_year": 2023,
+        "n_sites": 11,
+        "n_operators": 4,
+        "mean_site_err_pct": 15.39,
+        "median_site_err_pct": 11.24,
+        "pct_sites_over_budget": 63.64,
+        "sum_est_m": 987.08,
+        "sum_act_m": 1161.3,
+        "agg_dollar_err_pct": 17.65
+      },
+      {
+        "spend_year": 2024,
+        "n_sites": 10,
+        "n_operators": 4,
+        "mean_site_err_pct": -2.7,
+        "median_site_err_pct": -8.98,
+        "pct_sites_over_budget": 30.0,
+        "sum_est_m": 811.22,
+        "sum_act_m": 807.98,
+        "agg_dollar_err_pct": -0.4
+      },
+      {
+        "spend_year": 2025,
+        "n_sites": 10,
+        "n_operators": 4,
+        "mean_site_err_pct": 24.55,
+        "median_site_err_pct": 26.99,
+        "pct_sites_over_budget": 80.0,
+        "sum_est_m": 686.22,
+        "sum_act_m": 801.28,
+        "agg_dollar_err_pct": 16.77
+      }
+    ],
+    "multi_operator_eac_nominal_drift": [
+      {
+        "plant": "Crystal River 3",
+        "operator_group": "Private_NorthStar",
+        "window": "2020->2025",
+        "eac_start_m": 853.78,
+        "eac_end_m": 788.02,
+        "eac_nominal_chg_pct": -7.7
+      },
+      {
+        "plant": "Fort Calhoun",
+        "operator_group": "Utility_DECON",
+        "window": "2021->2025",
+        "eac_start_m": 1422.27,
+        "eac_end_m": 1439.24,
+        "eac_nominal_chg_pct": 1.2
+      },
+      {
+        "plant": "Indian Point 1",
+        "operator_group": "Private_Holtec",
+        "window": "2021->2025",
+        "eac_start_m": 624.0,
+        "eac_end_m": 774.0,
+        "eac_nominal_chg_pct": 24.0
+      },
+      {
+        "plant": "Indian Point 2",
+        "operator_group": "Private_Holtec",
+        "window": "2021->2025",
+        "eac_start_m": 774.0,
+        "eac_end_m": 1068.0,
+        "eac_nominal_chg_pct": 38.0
+      },
+      {
+        "plant": "Indian Point 3",
+        "operator_group": "Private_Holtec",
+        "window": "2021->2025",
+        "eac_start_m": 1058.0,
+        "eac_end_m": 1166.0,
+        "eac_nominal_chg_pct": 10.2
+      },
+      {
+        "plant": "Kewaunee",
+        "operator_group": "Private_EnergySolutions",
+        "window": "2023->2025",
+        "eac_start_m": 912.0,
+        "eac_end_m": 1211.6,
+        "eac_nominal_chg_pct": 32.9
+      },
+      {
+        "plant": "Oyster Creek",
+        "operator_group": "Private_Holtec",
+        "window": "2021->2025",
+        "eac_start_m": 940.0,
+        "eac_end_m": 1015.0,
+        "eac_nominal_chg_pct": 8.0
+      },
+      {
+        "plant": "Pilgrim",
+        "operator_group": "Private_Holtec",
+        "window": "2021->2025",
+        "eac_start_m": 1158.0,
+        "eac_end_m": 1288.0,
+        "eac_nominal_chg_pct": 11.2
+      },
+      {
+        "plant": "Vermont Yankee",
+        "operator_group": "Private_NorthStar",
+        "window": "2019->2025",
+        "eac_start_m": 791.64,
+        "eac_end_m": 823.57,
+        "eac_nominal_chg_pct": 4.0
+      }
+    ],
+    "millstone1_safstor_2024_ssce_stepup_pct": 58.8,
+    "cost_per_mwt_benchmarks": [
+      {
+        "plant": "Zion 1-2 (Completed DECON)",
+        "operator_group": "Private_EnergySolutions",
+        "reactor_type": "PWR",
+        "mw_th": 6500,
+        "status": "Completed_2023",
+        "cum_rad_sr_spent_m": 662.2,
+        "rem_rad_sr_m": 0.0,
+        "eac_rad_sr_m": 662.2,
+        "accession_number": "ML23094A132",
+        "eac_per_mwt_usd_k": 101.9
+      },
+      {
+        "plant": "Indian Point 3",
+        "operator_group": "Private_Holtec",
+        "reactor_type": "PWR",
+        "mw_th": 3216,
+        "status": "Active_DECON",
+        "cum_rad_sr_spent_m": 204.2,
+        "rem_rad_sr_m": 465.4,
+        "eac_rad_sr_m": 669.6,
+        "accession_number": "ML26085A513",
+        "eac_per_mwt_usd_k": 208.2
+      },
+      {
+        "plant": "Indian Point 2",
+        "operator_group": "Private_Holtec",
+        "reactor_type": "PWR",
+        "mw_th": 3216,
+        "status": "Active_DECON",
+        "cum_rad_sr_spent_m": 327.0,
+        "rem_rad_sr_m": 438.9,
+        "eac_rad_sr_m": 765.9,
+        "accession_number": "ML26085A513",
+        "eac_per_mwt_usd_k": 238.2
+      },
+      {
+        "plant": "Crystal River 3",
+        "operator_group": "Private_NorthStar",
+        "reactor_type": "PWR",
+        "mw_th": 2609,
+        "status": "NearComplete_2027",
+        "cum_rad_sr_spent_m": 612.37,
+        "rem_rad_sr_m": 74.43,
+        "eac_rad_sr_m": 686.8,
+        "accession_number": "ML26083A244",
+        "eac_per_mwt_usd_k": 263.2
+      },
+      {
+        "plant": "Vermont Yankee",
+        "operator_group": "Private_NorthStar",
+        "reactor_type": "BWR",
+        "mw_th": 1912,
+        "status": "NearComplete_2026",
+        "cum_rad_sr_spent_m": 510.82,
+        "rem_rad_sr_m": 36.25,
+        "eac_rad_sr_m": 547.07,
+        "accession_number": "ML26089A362",
+        "eac_per_mwt_usd_k": 286.1
+      },
+      {
+        "plant": "Oyster Creek",
+        "operator_group": "Private_Holtec",
+        "reactor_type": "BWR",
+        "mw_th": 1930,
+        "status": "Active_DECON",
+        "cum_rad_sr_spent_m": 491.3,
+        "rem_rad_sr_m": 124.2,
+        "eac_rad_sr_m": 615.5,
+        "accession_number": "ML26085A513",
+        "eac_per_mwt_usd_k": 318.9
+      },
+      {
+        "plant": "Pilgrim",
+        "operator_group": "Private_Holtec",
+        "reactor_type": "BWR",
+        "mw_th": 2028,
+        "status": "Active_DECON",
+        "cum_rad_sr_spent_m": 517.8,
+        "rem_rad_sr_m": 225.7,
+        "eac_rad_sr_m": 743.5,
+        "accession_number": "ML26085A513",
+        "eac_per_mwt_usd_k": 366.6
+      },
+      {
+        "plant": "La Crosse (Completed DECON)",
+        "operator_group": "Private_EnergySolutions",
+        "reactor_type": "BWR",
+        "mw_th": 165,
+        "status": "Completed_2023",
+        "cum_rad_sr_spent_m": 83.3,
+        "rem_rad_sr_m": 0.0,
+        "eac_rad_sr_m": 83.3,
+        "accession_number": "ML23074A055",
+        "eac_per_mwt_usd_k": 504.8
+      },
+      {
+        "plant": "Kewaunee",
+        "operator_group": "Private_EnergySolutions",
+        "reactor_type": "PWR",
+        "mw_th": 1772,
+        "status": "Active_DECON",
+        "cum_rad_sr_spent_m": 494.1,
+        "rem_rad_sr_m": 459.7,
+        "eac_rad_sr_m": 953.8,
+        "accession_number": "ML26085A231",
+        "eac_per_mwt_usd_k": 538.3
+      },
+      {
+        "plant": "Fort Calhoun",
+        "operator_group": "Utility_DECON",
+        "reactor_type": "PWR",
+        "mw_th": 1500,
+        "status": "NearComplete_2026",
+        "cum_rad_sr_spent_m": 926.83,
+        "rem_rad_sr_m": 58.8,
+        "eac_rad_sr_m": 985.63,
+        "accession_number": "ML26064A108",
+        "eac_per_mwt_usd_k": 657.1
+      }
+    ]
+  },
+  "pillar_1d_schedule_shifts": [
+    {
+      "plant": "Crystal River Nuclear Generating Plant, Unit 3",
+      "operator_group": "Private_NorthStar",
+      "comp_yr_2021_secy": 2026,
+      "comp_yr_2025_secy": 2026,
+      "shift_years": 0
+    },
+    {
+      "plant": "Dresden Nuclear Power Station, Unit 1",
+      "operator_group": "Utility_SAFSTOR",
+      "comp_yr_2021_secy": 2036,
+      "comp_yr_2025_secy": 2036,
+      "shift_years": 0
+    },
+    {
+      "plant": "Duane Arnold Energy Center",
+      "operator_group": "Utility_SAFSTOR",
+      "comp_yr_2021_secy": 2036,
+      "comp_yr_2025_secy": 2080,
+      "shift_years": 44
+    },
+    {
+      "plant": "Fermi, Unit 1",
+      "operator_group": "Utility_SAFSTOR",
+      "comp_yr_2021_secy": 2032,
+      "comp_yr_2025_secy": 2032,
+      "shift_years": 0
+    },
+    {
+      "plant": "Fort Calhoun Nuclear Power Plant",
+      "operator_group": "Utility_DECON",
+      "comp_yr_2021_secy": 2026,
+      "comp_yr_2025_secy": 2026,
+      "shift_years": 0
+    },
+    {
+      "plant": "Indian Point Nuclear Generating, Unit 1",
+      "operator_group": "Private_Holtec",
+      "comp_yr_2021_secy": 2026,
+      "comp_yr_2025_secy": 2033,
+      "shift_years": 7
+    },
+    {
+      "plant": "Kewaunee Power Station",
+      "operator_group": "Private_EnergySolutions",
+      "comp_yr_2021_secy": 2073,
+      "comp_yr_2025_secy": 2031,
+      "shift_years": -42
+    },
+    {
+      "plant": "Millstone Power Station, Unit 1",
+      "operator_group": "Utility_SAFSTOR",
+      "comp_yr_2021_secy": 2056,
+      "comp_yr_2025_secy": 2056,
+      "shift_years": 0
+    },
+    {
+      "plant": "Nuclear Ship Savannah",
+      "operator_group": "Special_or_Research",
+      "comp_yr_2021_secy": 2031,
+      "comp_yr_2025_secy": 2031,
+      "shift_years": 0
+    },
+    {
+      "plant": "Oyster Creek Nuclear Generating Station",
+      "operator_group": "Private_Holtec",
+      "comp_yr_2021_secy": 2025,
+      "comp_yr_2025_secy": 2029,
+      "shift_years": 4
+    },
+    {
+      "plant": "Peach Bottom Atomic Power Station, Unit 1",
+      "operator_group": "Utility_SAFSTOR",
+      "comp_yr_2021_secy": 2034,
+      "comp_yr_2025_secy": 2034,
+      "shift_years": 0
+    },
+    {
+      "plant": "Pilgrim Nuclear Power Station",
+      "operator_group": "Private_Holtec",
+      "comp_yr_2021_secy": 2025,
+      "comp_yr_2025_secy": 2031,
+      "shift_years": 6
+    },
+    {
+      "plant": "San Onofre Nuclear Generating Station, Unit 1",
+      "operator_group": "Utility_DECON",
+      "comp_yr_2021_secy": 2028,
+      "comp_yr_2025_secy": 2052,
+      "shift_years": 24
+    },
+    {
+      "plant": "San Onofre Nuclear Generating Station, Unit 2",
+      "operator_group": "Utility_DECON",
+      "comp_yr_2021_secy": 2028,
+      "comp_yr_2025_secy": 2053,
+      "shift_years": 25
+    },
+    {
+      "plant": "San Onofre Nuclear Generating Station, Unit 3",
+      "operator_group": "Utility_DECON",
+      "comp_yr_2021_secy": 2028,
+      "comp_yr_2025_secy": 2053,
+      "shift_years": 25
+    },
+    {
+      "plant": "Three Mile Island Nuclear Station, Unit 1",
+      "operator_group": "Utility_SAFSTOR",
+      "comp_yr_2021_secy": 2079,
+      "comp_yr_2025_secy": 2081,
+      "shift_years": 2
+    },
+    {
+      "plant": "Three Mile Island Nuclear Station, Unit 2",
+      "operator_group": "Private_EnergySolutions",
+      "comp_yr_2021_secy": 2037,
+      "comp_yr_2025_secy": 2056,
+      "shift_years": 19
+    },
+    {
+      "plant": "Vallecitos Boiling-Water Reactor (VBWR)",
+      "operator_group": "Special_or_Research",
+      "comp_yr_2021_secy": 2025,
+      "comp_yr_2025_secy": 2025,
+      "shift_years": 0
+    },
+    {
+      "plant": "Vallecitos Experimental Superheat Reactor (EVESR)",
+      "operator_group": "Special_or_Research",
+      "comp_yr_2021_secy": 2030,
+      "comp_yr_2025_secy": 2030,
+      "shift_years": 0
+    },
+    {
+      "plant": "Vermont Yankee Nuclear Power Station",
+      "operator_group": "Private_NorthStar",
+      "comp_yr_2021_secy": 2030,
+      "comp_yr_2025_secy": 2030,
+      "shift_years": 0
+    }
+  ]
+}

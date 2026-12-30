@@ -1,0 +1,21 @@
+plant,operator_group,strategy,years_rem,t_sim_allin,dtf_balance_m,total_trust_balance_m,rem_rad_m,rem_sf_m,rem_sr_m,rem_total_m,nrc_det_pass,nrc_det_end_m,rad_p_short_rho0_pct,rad_p_short_emp_rho_pct,rad_cost_std_rho0_pct,rad_cost_std_emp_rho_pct,allin_doe_p_short_pct,allin_doe_p_mid_insolv_pct,allin_doe_p05_m,allin_doe_p50_m,allin_noreimb_p_short_pct,allin_noreimb_p05_m
+Kewaunee,Private_EnergySolutions,DECON,6,15,653.2,653.2,441.2,217.7,18.5,677.4,True,268.5,0.83,1.84,6.68,14.58,5.56,7.86,-7.9,267.4,40.19,-260.6
+Three Mile Island 2,Private_EnergySolutions,DECON,31,31,789.2,789.2,777.1,113.4,40.5,931.0,True,547.4,17.09,17.47,4.43,14.33,22.15,22.15,-403.0,529.6,29.69,-537.2
+Indian Point 1,Private_Holtec,DECON,8,15,643.0,643.0,514.0,65.0,48.5,628.0,True,197.0,5.73,8.91,5.77,14.44,19.04,20.3,-133.1,163.2,31.0,-205.5
+Indian Point 2,Private_Holtec,DECON,8,15,498.0,498.0,375.0,128.0,53.0,556.0,True,177.6,3.31,5.51,5.79,14.42,20.63,23.99,-110.0,118.0,52.69,-256.5
+Indian Point 3,Private_Holtec,DECON,8,15,421.0,421.0,341.0,123.0,56.0,520.0,True,124.2,6.38,9.82,5.79,14.45,34.1,38.37,-143.9,51.3,69.68,-291.8
+Oyster Creek,Private_Holtec,DECON,4,15,335.7,335.7,136.0,74.0,27.0,237.0,True,222.5,0.0,0.0,8.2,14.68,0.08,0.14,97.7,246.0,2.61,20.9
+Palisades,Private_Holtec,Restart_2025,10,15,612.0,612.0,425.0,184.0,42.0,651.0,True,275.6,1.71,3.13,5.19,14.37,10.23,12.87,-59.9,225.6,41.84,-269.0
+Pilgrim,Private_Holtec,DECON,6,15,465.9,465.9,194.0,276.0,18.0,488.0,True,319.3,0.01,0.01,6.68,14.48,0.25,0.71,116.4,323.7,39.26,-187.0
+Crystal River 3,Private_NorthStar,DECON,2,15,321.12,325.5,48.59,212.1,25.84,286.53,True,284.9,0.0,0.0,11.86,15.25,0.0,0.0,157.0,323.4,15.87,-54.3
+Vermont Yankee,Private_NorthStar,DECON,5,15,93.38,93.38,36.25,269.93,0.0,306.18,True,65.1,0.0,0.0,7.34,14.54,17.74,61.89,-16.6,21.4,100.0,-348.8
+Fort Calhoun,Utility_DECON,DECON,2,15,339.71,339.71,52.93,323.39,5.87,382.19,True,299.8,0.0,0.0,11.84,15.31,0.0,0.0,167.4,339.1,48.04,-170.6
+San Onofre 1,Utility_DECON,DECON,27,27,519.3,519.3,35.6,60.5,137.7,233.8,True,845.2,0.0,0.0,4.47,14.39,0.14,0.14,214.1,796.2,0.53,154.7
+San Onofre 2,Utility_DECON,DECON,28,28,1224.6,1224.6,214.0,486.3,507.7,1208.0,True,1883.7,0.0,0.0,4.46,14.3,3.96,3.96,56.6,1379.1,20.11,-476.6
+San Onofre 3,Utility_DECON,DECON,28,28,1553.8,1553.8,197.5,528.6,726.8,1452.9,True,2476.0,0.0,0.0,4.46,14.44,3.52,3.52,95.2,1766.0,16.56,-495.3
+Zion 1-2 ISFSI,Utility_ISFSI_PostDECON,ISFSI_Only,15,15,14.26,66.87,12.58,167.22,0.0,179.8,True,5.2,14.86,16.64,4.56,14.32,0.57,10.6,12.9,42.1,99.94,-186.4
+Dresden 1,Utility_SAFSTOR,SAFSTOR,11,15,519.65,572.24,357.56,33.85,0.0,391.42,True,245.9,1.71,2.88,4.92,14.37,1.65,1.79,69.6,358.4,2.73,36.2
+Duane Arnold,Utility_SAFSTOR,SAFSTOR_RestartEval,55,55,780.89,780.89,759.96,244.19,40.85,1045.01,True,1345.3,10.2,10.35,4.49,14.34,13.43,13.43,-421.2,1610.3,23.61,-783.0
+Millstone 1,Utility_SAFSTOR,SAFSTOR,31,31,1079.2,1079.2,636.6,275.7,19.6,931.9,True,1247.8,2.4,2.75,4.47,14.43,3.7,3.7,68.3,1382.8,11.66,-241.5
+Peach Bottom 1,Utility_SAFSTOR,SAFSTOR,49,49,202.47,202.47,319.28,0.0,0.0,319.28,True,225.3,24.59,24.56,4.49,14.3,24.8,24.8,-229.7,274.4,24.66,-229.8
+Three Mile Island 1,Utility_SAFSTOR,SAFSTOR_RestartEval,56,56,694.19,694.19,916.4,92.46,119.29,1128.15,True,923.1,20.68,20.65,4.53,14.35,27.44,27.44,-895.5,923.3,32.7,-1049.9

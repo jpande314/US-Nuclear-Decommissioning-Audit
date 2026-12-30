@@ -1,0 +1,21 @@
+plant,operator_group,comp_yr_2021_secy,comp_yr_2025_secy,shift_years
+"Crystal River Nuclear Generating Plant, Unit 3",Private_NorthStar,2026,2026,0
+"Dresden Nuclear Power Station, Unit 1",Utility_SAFSTOR,2036,2036,0
+Duane Arnold Energy Center,Utility_SAFSTOR,2036,2080,44
+"Fermi, Unit 1",Utility_SAFSTOR,2032,2032,0
+Fort Calhoun Nuclear Power Plant,Utility_DECON,2026,2026,0
+"Indian Point Nuclear Generating, Unit 1",Private_Holtec,2026,2033,7
+Kewaunee Power Station,Private_EnergySolutions,2073,2031,-42
+"Millstone Power Station, Unit 1",Utility_SAFSTOR,2056,2056,0
+Nuclear Ship Savannah,Special_or_Research,2031,2031,0
+Oyster Creek Nuclear Generating Station,Private_Holtec,2025,2029,4
+"Peach Bottom Atomic Power Station, Unit 1",Utility_SAFSTOR,2034,2034,0
+Pilgrim Nuclear Power Station,Private_Holtec,2025,2031,6
+"San Onofre Nuclear Generating Station, Unit 1",Utility_DECON,2028,2052,24
+"San Onofre Nuclear Generating Station, Unit 2",Utility_DECON,2028,2053,25
+"San Onofre Nuclear Generating Station, Unit 3",Utility_DECON,2028,2053,25
+"Three Mile Island Nuclear Station, Unit 1",Utility_SAFSTOR,2079,2081,2
+"Three Mile Island Nuclear Station, Unit 2",Private_EnergySolutions,2037,2056,19
+Vallecitos Boiling-Water Reactor (VBWR),Special_or_Research,2025,2025,0
+Vallecitos Experimental Superheat Reactor (EVESR),Special_or_Research,2030,2030,0
+Vermont Yankee Nuclear Power Station,Private_NorthStar,2030,2030,0

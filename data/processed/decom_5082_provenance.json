@@ -1,0 +1,13 @@
+{
+  "commercial_secy_table2_coverage": "19 of 19 commercial power reactors (100% population census) + Zion 1-2 post-teardown ISFSI + La Crosse completed DECON",
+  "dce_rows": 77,
+  "annual_spend_rows": 75,
+  "variance_pairs": 51,
+  "latest_2025ye_sites": 20,
+  "compliance_anomalies_documented": [
+    "Vermont Yankee ML26089A362 Note 2 & Note 3: Prose states 2025 actuals ($43.831M) were 'less than that forecasted $35.350 million', whereas Actual vs Forecast table on same page shows +$8.481M (+24.0%) overrun.",
+    "Duane Arnold ML26083A301 Attachment A Note (1): NextEra self-discloses that its prior-year 2025 report (ML25084A051) shifted the estimated cost row by one column.",
+    "Kewaunee ML26085A231 & TMI-2 ML26090A336: Disclosed switch in 2026 filings from netting assumed DOE spent-fuel recoveries against remaining SF liabilities to reporting gross remaining SF costs.",
+    "TMI-2 ML24092A001 Table 2 (p.6): Deterministic 2% real-return cash-flow table projects negative mid-project trust balances in 2053 (-$0.8M), 2054 (-$5.2M), and 2055 (-$2.0M) before assumed 2056 DOE reimbursement."
+  ]
+}

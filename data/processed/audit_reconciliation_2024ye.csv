@@ -1,0 +1,20 @@
+plant,operator_group,5082_bal_m,secy_bal_m,bal_diff%,5082_rad_m,5082_tot_m,secy_col5_m,rad_vs_secy%,tot_vs_secy%,secy_reporting_basis
+Kewaunee,Private_EnergySolutions,752.4,752.4,0.0,524.0,712.8,524.0,0.0,36.03,RAD-ONLY
+Three Mile Island 2,Private_EnergySolutions,794.6,794.6,0.0,842.9,874.1,842.9,0.0,3.7,RAD-ONLY
+Indian Point 1,Private_Holtec,660.8,660.8,0.0,500.0,650.0,500.0,0.0,30.0,RAD-ONLY
+Indian Point 2,Private_Holtec,520.9,520.9,0.0,383.0,620.0,383.0,0.0,61.88,RAD-ONLY
+Indian Point 3,Private_Holtec,479.6,479.6,0.0,375.0,606.0,375.0,0.0,61.6,RAD-ONLY
+Oyster Creek,Private_Holtec,362.4,362.4,0.0,162.0,302.0,162.0,0.0,86.42,RAD-ONLY
+Palisades,Private_Holtec,568.9,568.9,0.0,412.0,575.0,412.0,0.0,39.56,RAD-ONLY
+Pilgrim,Private_Holtec,484.7,484.7,0.0,212.0,557.0,212.0,0.0,162.74,RAD-ONLY
+Crystal River 3,Private_NorthStar,331.36,331.36,0.0,77.08,314.81,77.08,-0.0,308.4,RAD-ONLY
+Vermont Yankee,Private_NorthStar,113.81,113.81,-0.0,71.57,341.5,71.57,0.0,377.17,RAD-ONLY
+Fort Calhoun,Utility_DECON,403.66,403.66,-0.0,112.15,446.25,123.68,-9.33,260.8,RAD+SR (Excl. SF)
+San Onofre 1,Utility_DECON,489.3,489.3,0.0,36.5,229.5,229.5,-84.1,0.0,ALL-IN (Rad+SF+SR)
+San Onofre 2,Utility_DECON,1221.2,1221.2,0.0,273.7,1248.0,1248.0,-78.07,0.0,ALL-IN (Rad+SF+SR)
+San Onofre 3,Utility_DECON,1543.6,1543.6,0.0,267.3,1502.9,1502.9,-82.21,0.0,ALL-IN (Rad+SF+SR)
+Dresden 1,Utility_SAFSTOR,480.87,480.86,0.0,353.25,386.08,353.25,0.0,9.29,RAD-ONLY
+Duane Arnold,Utility_SAFSTOR,694.03,694.03,-0.0,743.99,1027.69,743.99,0.0,38.13,RAD-ONLY
+Millstone 1,Utility_SAFSTOR,940.8,940.8,0.0,624.9,915.9,624.9,0.0,46.57,RAD-ONLY
+Peach Bottom 1,Utility_SAFSTOR,178.71,178.71,0.0,258.75,258.75,258.75,-0.0,-0.0,RAD-ONLY
+Three Mile Island 1,Utility_SAFSTOR,633.08,633.08,-0.0,892.18,1100.33,892.18,0.0,23.33,RAD-ONLY

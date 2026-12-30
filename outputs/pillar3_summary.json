@@ -1,0 +1,337 @@
+{
+  "raw_doe_records": 756,
+  "raw_doe_total_b": 13.988,
+  "express_contract_raw_rows": 540,
+  "express_contract_unique_awards": 474,
+  "excluded_non_snf_awards": [
+    {
+      "control_nbr": 202006888,
+      "year": "2020",
+      "counsel_norm": "State of South Carolina (MOX \u2014 Excluded)",
+      "award_amt": 600000000.0
+    }
+  ],
+  "other_contract_top5": [
+    {
+      "control_nbr": 201701294,
+      "yr": "2017",
+      "cit": "41-USC-7101et seq",
+      "counsel": "Wiley Rein LLP (Rocky Flats \u2014 Excluded)",
+      "amt": 375000000.0,
+      "n_tranches": 5
+    },
+    {
+      "control_nbr": 201206008,
+      "yr": "2012",
+      "cit": "28-USC-1491 Implied Contr",
+      "counsel": "Greenberg Traurig LLP (Yankees)",
+      "amt": 266104245.0,
+      "n_tranches": 3
+    },
+    {
+      "control_nbr": 201600855,
+      "yr": "2015",
+      "cit": "28-USC-1491 Implied Contr",
+      "counsel": "Morgan, Lewis & Bockius LLP",
+      "amt": 88272977.17,
+      "n_tranches": 1
+    },
+    {
+      "control_nbr": 200900888,
+      "yr": "2008",
+      "cit": "28-USC-1491 Implied Contr",
+      "counsel": "Morgan, Lewis & Bockius LLP",
+      "amt": 82791332.67,
+      "n_tranches": 1
+    },
+    {
+      "control_nbr": 2026006119,
+      "yr": "2026",
+      "cit": "41-USC-7101et seq",
+      "counsel": "Wiley Rein LLP (Rocky Flats \u2014 Excluded)",
+      "amt": 65000000.0,
+      "n_tranches": 1
+    }
+  ],
+  "snf_unique_awards": 473,
+  "snf_cumulative_all_through_sep2026_b": 11.968,
+  "snf_cumulative_through_fy2025_b": 11.341,
+  "snf_fy2026_b": 0.627,
+  "crs_benchmark_fy2025_b": 12.2,
+  "reconcile_gap_vs_crs_b": -0.859,
+  "steady_state_fy2011_2025_mean_m_yr": 729.5,
+  "steady_state_fy2011_2025_median_m_yr": 728.7,
+  "recorded_counsel_awards_count": 382,
+  "recorded_counsel_total_b": 9.017,
+  "morgan_lewis_share_pct": 48.4,
+  "pillsbury_share_pct": 20.4,
+  "balch_bingham_share_pct": 4.2,
+  "top3_firms_share_pct": 73.0,
+  "top4_firms_incl_pierce_atwood_share_pct": 77.6,
+  "top12_payees": [
+    {
+      "counsel_norm": "Morgan, Lewis & Bockius LLP",
+      "n_awards": 181,
+      "total_b": 4.362
+    },
+    {
+      "counsel_norm": "Pillsbury Winthrop Shaw Pittman LLP",
+      "n_awards": 95,
+      "total_b": 1.842
+    },
+    {
+      "counsel_norm": "Pierce Atwood LLP (Yankees)",
+      "n_awards": 4,
+      "total_b": 0.416
+    },
+    {
+      "counsel_norm": "Tennessee Valley Authority",
+      "n_awards": 10,
+      "total_b": 0.377
+    },
+    {
+      "counsel_norm": "Balch & Bingham LLP",
+      "n_awards": 3,
+      "total_b": 0.377
+    },
+    {
+      "counsel_norm": "Entergy Services (Direct)",
+      "n_awards": 5,
+      "total_b": 0.21
+    },
+    {
+      "counsel_norm": "Pacific Gas & Electric Co. (Direct)",
+      "n_awards": 9,
+      "total_b": 0.154
+    },
+    {
+      "counsel_norm": "Jager Smith / Wise Carter (System Fuels)",
+      "n_awards": 4,
+      "total_b": 0.137
+    },
+    {
+      "counsel_norm": "Duke Energy Corp. (Direct)",
+      "n_awards": 4,
+      "total_b": 0.132
+    },
+    {
+      "counsel_norm": "NextEra / FPL (Direct)",
+      "n_awards": 4,
+      "total_b": 0.116
+    },
+    {
+      "counsel_norm": "Sacramento Municipal Utility District (Direct)",
+      "n_awards": 4,
+      "total_b": 0.112
+    },
+    {
+      "counsel_norm": "Jenner & Block LLP",
+      "n_awards": 9,
+      "total_b": 0.103
+    }
+  ],
+  "annual_series": [
+    {
+      "year": "2009",
+      "n_awards": 4,
+      "total_m": 244.33,
+      "median_m": 60.04,
+      "cum_b": 0.24
+    },
+    {
+      "year": "2010",
+      "n_awards": 12,
+      "total_m": 269.07,
+      "median_m": 13.78,
+      "cum_b": 0.51
+    },
+    {
+      "year": "2011",
+      "n_awards": 29,
+      "total_m": 1067.38,
+      "median_m": 24.33,
+      "cum_b": 1.58
+    },
+    {
+      "year": "2012",
+      "n_awards": 20,
+      "total_m": 830.16,
+      "median_m": 30.09,
+      "cum_b": 2.41
+    },
+    {
+      "year": "2013",
+      "n_awards": 28,
+      "total_m": 687.21,
+      "median_m": 11.74,
+      "cum_b": 3.1
+    },
+    {
+      "year": "2014",
+      "n_awards": 29,
+      "total_m": 990.28,
+      "median_m": 20.82,
+      "cum_b": 4.09
+    },
+    {
+      "year": "2015",
+      "n_awards": 28,
+      "total_m": 517.85,
+      "median_m": 15.71,
+      "cum_b": 4.61
+    },
+    {
+      "year": "2016",
+      "n_awards": 32,
+      "total_m": 1022.68,
+      "median_m": 21.45,
+      "cum_b": 5.63
+    },
+    {
+      "year": "2017",
+      "n_awards": 31,
+      "total_m": 533.71,
+      "median_m": 12.14,
+      "cum_b": 6.16
+    },
+    {
+      "year": "2018",
+      "n_awards": 28,
+      "total_m": 614.52,
+      "median_m": 12.9,
+      "cum_b": 6.78
+    },
+    {
+      "year": "2019",
+      "n_awards": 26,
+      "total_m": 427.65,
+      "median_m": 12.28,
+      "cum_b": 7.2
+    },
+    {
+      "year": "2020",
+      "n_awards": 30,
+      "total_m": 644.93,
+      "median_m": 13.14,
+      "cum_b": 7.85
+    },
+    {
+      "year": "2021",
+      "n_awards": 25,
+      "total_m": 421.3,
+      "median_m": 14.23,
+      "cum_b": 8.27
+    },
+    {
+      "year": "2022",
+      "n_awards": 34,
+      "total_m": 941.34,
+      "median_m": 11.8,
+      "cum_b": 9.21
+    },
+    {
+      "year": "2023",
+      "n_awards": 29,
+      "total_m": 558.3,
+      "median_m": 15.33,
+      "cum_b": 9.77
+    },
+    {
+      "year": "2024",
+      "n_awards": 34,
+      "total_m": 1165.58,
+      "median_m": 11.58,
+      "cum_b": 10.94
+    },
+    {
+      "year": "2025",
+      "n_awards": 31,
+      "total_m": 599.06,
+      "median_m": 13.87,
+      "cum_b": 11.54
+    },
+    {
+      "year": "2026",
+      "n_awards": 23,
+      "total_m": 432.53,
+      "median_m": 13.65,
+      "cum_b": 11.97
+    }
+  ],
+  "docket_verification_audit": [
+    {
+      "control_nbr": "202006888",
+      "year": "2020",
+      "amount_m": 600.0,
+      "counsel": "State of South Carolina",
+      "classification": "EXCLUDED (Non-SNF: Savannah River MOX termination settlement)"
+    },
+    {
+      "control_nbr": "201701294",
+      "year": "2017",
+      "amount_m": 375.4,
+      "counsel": "Wiley Rein LLP (Implied Contr)",
+      "classification": "EXCLUDED (Non-SNF: Rocky Flats Price-Anderson indemnity settlement, Cook v. Rockwell)"
+    },
+    {
+      "control_nbr": "201206008",
+      "year": "2012",
+      "amount_m": 266.17,
+      "counsel": "Greenberg Traurig LLP",
+      "classification": "CONFIRMED SNF (Yankee Atomic / Maine Yankee / Connecticut Yankee Phase I, 679 F.3d 1354)"
+    },
+    {
+      "control_nbr": "201402359",
+      "year": "2014",
+      "amount_m": 235.41,
+      "counsel": "Robert H. Stier, Jr. / Pierce Atwood LLP",
+      "classification": "CONFIRMED SNF (Three Yankees Phase II damages judgment)"
+    },
+    {
+      "control_nbr": "201903747",
+      "year": "2019",
+      "amount_m": 103.27,
+      "counsel": "Pierce Atwood LLP",
+      "classification": "CONFIRMED SNF (Three Yankees Phase IV damages judgment)"
+    },
+    {
+      "control_nbr": "201700267",
+      "year": "2016",
+      "amount_m": 73.5,
+      "counsel": "Duane Morris LLP",
+      "classification": "CONFIRMED SNF (Energy Northwest / Columbia Generating Station SNF settlement)"
+    },
+    {
+      "control_nbr": "201805857",
+      "year": "2018",
+      "amount_m": 62.0,
+      "counsel": "L. Jager Smith, Jr. / Jager Smith LLC",
+      "classification": "CONFIRMED SNF (System Fuels / Entergy Grand Gulf SNF judgment)"
+    },
+    {
+      "control_nbr": "202405465",
+      "year": "2024",
+      "amount_m": 7.47,
+      "counsel": "Fraser Stryker PC LLO (Omaha, NE)",
+      "classification": "EXACT CROSS-AGENCY MATCH: $7,469,999.56 wired 2024-08-22 = $7,469,999 deposited into Fort Calhoun DTF in NRC ML25071A078"
+    },
+    {
+      "control_nbr": "2026001977",
+      "year": "2026",
+      "amount_m": 8.42,
+      "counsel": "Dairyland Power Cooperative",
+      "classification": "CONFIRMED SNF (La Crosse Boiling Water Reactor ISFSI post-DECON SNF recovery)"
+    }
+  ],
+  "working_capital_and_overhead_estimates": {
+    "implied_float_2yr_lag_b": 1.46,
+    "implied_float_3yr_lag_b": 2.19,
+    "annual_opp_cost_2yr_at_4p5pct_m": 65.7,
+    "lit_overhead_1p5_to_3p5pct_m_yr": [
+      10.9,
+      25.5
+    ],
+    "holtec_6_unreimbursed_2025ye_m": 98.4,
+    "constellation_safstor_unreimbursed_2025ye_m": 16.8
+  }
+}

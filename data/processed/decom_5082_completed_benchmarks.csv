@@ -1,0 +1,11 @@
+plant,operator_group,reactor_type,mw_th,status,cum_rad_sr_spent_m,rem_rad_sr_m,eac_rad_sr_m,accession_number,eac_per_mwt_usd_k
+Zion 1-2 (Completed DECON),Private_EnergySolutions,PWR,6500,Completed_2023,662.2,0.0,662.2,ML23094A132,101.9
+La Crosse (Completed DECON),Private_EnergySolutions,BWR,165,Completed_2023,83.3,0.0,83.3,ML23074A055,504.8
+Crystal River 3,Private_NorthStar,PWR,2609,NearComplete_2027,612.37,74.43,686.8,ML26083A244,263.2
+Vermont Yankee,Private_NorthStar,BWR,1912,NearComplete_2026,510.82,36.25,547.07,ML26089A362,286.1
+Fort Calhoun,Utility_DECON,PWR,1500,NearComplete_2026,926.83,58.8,985.63,ML26064A108,657.1
+Oyster Creek,Private_Holtec,BWR,1930,Active_DECON,491.3,124.2,615.5,ML26085A513,318.9
+Pilgrim,Private_Holtec,BWR,2028,Active_DECON,517.8,225.7,743.5,ML26085A513,366.6
+Indian Point 2,Private_Holtec,PWR,3216,Active_DECON,327.0,438.9,765.9,ML26085A513,238.2
+Indian Point 3,Private_Holtec,PWR,3216,Active_DECON,204.2,465.4,669.6,ML26085A513,208.2
+Kewaunee,Private_EnergySolutions,PWR,1772,Active_DECON,494.1,459.7,953.8,ML26085A231,538.3
